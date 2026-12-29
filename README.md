@@ -19,9 +19,6 @@
 
 # CtrlHelp
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 **Unleash Your Keyboard's Potential**
 
 Welcome to the **CtrlHelp** repository! This project is a comprehensive suite of tools designed to help you master keyboard shortcuts, improve accessibility, and boost your productivity across Windows and the Web.
